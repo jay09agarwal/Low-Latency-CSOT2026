@@ -1,0 +1,8 @@
+--- Starting Simple Step 6 Test ---
+tick_index,timestamp_ns,symbol,side,price,qty
+count = 20
+p50  <= 256 ns
+p90  <= 1024 ns
+p99  <= 1024 ns
+p999 <= 1024 ns
+[+] Test Complete!
